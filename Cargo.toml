@@ -1,0 +1,10 @@
+[package]
+name = "advent-of-code-2023-16"
+description = "Solution to the 16th problem of the Advent of Code 2023."
+version = "0.1.0"
+authors = ["Kara <https://github.com/Karalynx>"]
+edition = "2024"
+license = "GPL-3.0"
+publish = false
+
+[dependencies]
